@@ -5,3 +5,4 @@ Forces PipeWire to use a fixed 128-sample quantum (buffer size) for lower audio 
 ## Installation
 Copy `99-force-128.conf` to `/etc/pipewire/pipewire.conf.d/` and restart PipeWire:
 `systemctl --user restart pipewire pipewire-pulse`
+Check status `pw-top`
